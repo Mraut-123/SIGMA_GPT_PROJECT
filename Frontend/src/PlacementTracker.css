@@ -1,0 +1,67 @@
+.placement-container {
+    padding: 20px;
+}
+
+.search-box {
+    margin: 10px 0;
+    padding: 8px;
+    width: 100%;
+}
+
+.cards {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.add-btn {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+.placement-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.placement-table th,
+.placement-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.status {
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.status.Applied {
+    background: #fff3cd;
+}
+
+.status.Interview {
+    background: #cce5ff;
+}
+
+.status.Offer {
+    background: #d4edda;
+}
+
+.status.Rejected {
+    background: #f8d7da;
+}
+
+.progress {
+    margin-top: 20px;
+}

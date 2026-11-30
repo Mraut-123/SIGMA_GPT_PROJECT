@@ -1,0 +1,134 @@
+/* SIDEBAR CONTAINER */
+
+.career-tools {
+    width: 320px;
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    height: fit-content;
+    border: 1px solid #e5e7eb;
+    position: sticky;
+    top: 30px;
+}
+
+
+/* small purple label */
+
+.career-hub {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #1d4ed8;
+    margin-bottom: 6px;
+}
+
+
+/* title */
+
+.career-title {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #374151;
+}
+
+
+/* tool item */
+
+.tool-item {
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* hover effect */
+
+.tool-item:hover {
+    background: #f1f5f9;
+}
+
+
+/* tool title */
+
+.tool-item p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* tool description */
+
+.tool-item small {
+    color: #6b7280;
+}
+
+
+/* DSA dropdown container */
+
+.dsa-dropdown {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px 0 15px 0;
+}
+
+
+/* heading */
+
+.dsa-dropdown h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #374151;
+}
+
+
+/* description */
+
+.dsa-desc {
+    font-size: 13px;
+    color: #4b5563;
+    margin: 6px 0 10px 0;
+    line-height: 1.4;
+}
+
+
+/* buttons container */
+
+.dsa-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+
+/* buttons */
+
+.solve-btn,
+.ai-btn {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(90deg, #2563eb, #14b8a6);
+    transition: 0.2s;
+}
+
+
+/* hover */
+
+.solve-btn:hover,
+.ai-btn:hover {
+    transform: scale(1.03);
+}
+
+.tool-icon {
+    font-size: 18px;
+}

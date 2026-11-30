@@ -1,0 +1,118 @@
+/* .dashboard-container {
+    flex: 1;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    color: black;
+} */
+
+.dashboard-container {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+.dashboard-content {
+    width: 60%;
+    flex: 1;
+    max-width: 700px;
+    color: black;
+}
+
+.dashboard-content h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.dashboard-content p {
+    color: black;
+    margin-bottom: 30px;
+    content: relative;
+}
+
+.new-chat-btn {
+    background: linear-gradient(90deg, #2563eb, #14b8a6);
+    color: black;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.new-chat-btn:hover {
+    transform: scale(1.05);
+}
+
+.recent-box {
+    margin-top: 40px;
+}
+
+.empty-box {
+    border: 2px dashed #d1d5db;
+    padding: 60px;
+    text-align: center;
+    border-radius: 16px;
+    color: grey;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.dashboard-sidebar {
+    width: 320px;
+    min-width: 320px;
+}
+
+.thread-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.thread-card:hover {
+    background: #f9fafb;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.logout-btn {
+    background: linear-gradient(#2563eb, #14b8a6);
+    color: white;
+    top: 20px;
+    right: 70px;
+    left: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+    width: auto;
+    font-weight: 500px;
+    padding: 12px, 14px;
+    /* position: absolute; */
+    /* FIXED */
+}
+
+
+/* .logout-btn:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+} */

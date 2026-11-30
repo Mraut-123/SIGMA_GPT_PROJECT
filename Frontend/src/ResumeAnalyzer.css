@@ -1,0 +1,63 @@
+.resume-container{
+  padding:25px;
+}
+
+.resume-header{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.back-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:6px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.resume-body{
+  display:grid;
+  grid-template-columns:50% 50%;
+  gap:20px;
+}
+
+.resume-input{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.resume-input textarea{
+  width:100%;
+  height:300px;
+  margin-top:10px;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+}
+
+.analyze-btn{
+  margin-top:10px;
+  background:#16a34a;
+  color:white;
+  border:none;
+  padding:8px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.resume-output{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.resume-output pre{
+  white-space:pre-wrap;
+  font-family:monospace;
+}
